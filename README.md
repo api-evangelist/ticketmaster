@@ -93,12 +93,20 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Ticketmaster Agentic Access](https://apis.io/agentic-access/ticketmaster/ticketmaster-agentic-access/)
 
-#### JSON Schema (2)
+#### JSON Schema (10)
 
 The data models the API reads and writes.
 
+- [Attraction](https://apis.io/schemas/ticketmaster/ticketmaster-attraction/)
+- [AttractionSearchResponse](https://apis.io/schemas/ticketmaster/ticketmaster-attraction-search-response/)
+- [ClassificationSearchResponse](https://apis.io/schemas/ticketmaster/ticketmaster-classification-search-response/)
 - [Ticketmaster Event](https://apis.io/schemas/ticketmaster/ticketmaster-event/)
+- [EventAvailability](https://apis.io/schemas/ticketmaster/ticketmaster-event-availability/)
+- [EventImages](https://apis.io/schemas/ticketmaster/ticketmaster-event-images/)
+- [EventOffers](https://apis.io/schemas/ticketmaster/ticketmaster-event-offers/)
+- [EventSearchResponse](https://apis.io/schemas/ticketmaster/ticketmaster-event-search-response/)
 - [Ticketmaster Venue](https://apis.io/schemas/ticketmaster/ticketmaster-venue/)
+- [VenueSearchResponse](https://apis.io/schemas/ticketmaster/ticketmaster-venue-search-response/)
 
 #### JSON Structure (1)
 
@@ -178,6 +186,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.ticketmaster.com)
 - [Documentation](https://developer.ticketmaster.com/products-and-docs/)
 - [Getting started](https://developer.ticketmaster.com/products-and-docs/apis/getting-started/)
+- [Support](https://help.ticketmaster.com)
 - [Blog](https://developer.ticketmaster.com/blog/)
 - [Terms of service](https://developer.ticketmaster.com/support/terms-of-use/)
 - [Privacy policy](https://www.ticketmaster.com/h/privacy.html)
@@ -185,18 +194,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 38.2** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 40.9** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 53.5 |
+| Contract quality | 58.2 |
 | Contract governance | 13.6 |
-| Operational transparency | 10.5 |
-| Developer ergonomics | 42.9 |
-| Access clarity | 26.3 |
+| Operational transparency | 11.9 |
+| Developer ergonomics | 44.0 |
+| Access clarity | 36.2 |
 
-**Agent readiness 20.7** — agent-aware
+**Agent readiness 22.1** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -219,8 +228,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/ticketmaster/](https://apis.io/providers/ticketmaster/).
 
